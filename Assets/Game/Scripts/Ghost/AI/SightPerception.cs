@@ -55,8 +55,29 @@ public class SightPerception : MonoBehaviour
             }
             
         }
-        return true;
+        return false;
     }
 
-    private void OnDrawGizmo
+    private void OnDrawGizmos()
+    {
+        if (_eyePosition == null)
+        {
+            return;
+        }
+
+        Gizmos.color = Color.red;
+        bool isSeeTarget = CheckSight();
+        if (isSeeTarget == true)
+        {
+            Gizmos.color = Color.green;
+        }
+
+        Gizmos.DrawWireSphere(_eyePosition.position, _viewDistance);
+
+        Vector3 left = Quaternion.Euler(0, -_viewAngle / 2, 0) * _eyePosition.forward;
+        Vector3 right = Quaternion.Euler(0, _viewAngle / 2, 0) * _eyePosition.forward;
+    
+        Gizmos.DrawRay(_eyePosition.position, left * _viewDistance);
+        Gizmos.DrawRay(_eyePosition.position, right * _viewDistance);
+    }
 }
