@@ -102,3 +102,40 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# ── Aset 3D: hanya yang dipakai scene yang ikut ──
+/Assets/Game/Resources/Art Passes/*
+
+# Door
+!/Assets/Game/Resources/Art Passes/Door.meta
+!/Assets/Game/Resources/Art Passes/Door/
+/Assets/Game/Resources/Art Passes/Door/Texture/*
+!/Assets/Game/Resources/Art Passes/Door/Texture/Door_7/
+!/Assets/Game/Resources/Art Passes/Door/Texture/Door_7.meta
+!/Assets/Game/Resources/Art Passes/Door/Texture/Door_Knob/
+!/Assets/Game/Resources/Art Passes/Door/Texture/Door_Knob.meta
+
+# Keys
+!/Assets/Game/Resources/Art Passes/Keys.meta
+!/Assets/Game/Resources/Art Passes/Keys/
+/Assets/Game/Resources/Art Passes/Keys/*
+!/Assets/Game/Resources/Art Passes/Keys/Key With Tag/
+!/Assets/Game/Resources/Art Passes/Keys/Key With Tag.meta
+
+# Props
+!/Assets/Game/Resources/Art Passes/Props.meta
+!/Assets/Game/Resources/Art Passes/Props/
+/Assets/Game/Resources/Art Passes/Props/*
+!/Assets/Game/Resources/Art Passes/Props/Flash Light/
+!/Assets/Game/Resources/Art Passes/Props/Flash Light.meta
+!/Assets/Game/Resources/Art Passes/Props/Battery/
+!/Assets/Game/Resources/Art Passes/Props/Battery.meta
+
+# Master Bedroom
+!/Assets/Game/Resources/Art Passes/Master Bedroom.meta
+!/Assets/Game/Resources/Art Passes/Master Bedroom/
+/Assets/Game/Resources/Art Passes/Master Bedroom/*
+!/Assets/Game/Resources/Art Passes/Master Bedroom/Wardrobe/
+!/Assets/Game/Resources/Art Passes/Master Bedroom/Wardrobe.meta
+!/Assets/Game/Resources/Art Passes/Master Bedroom/Nightstand/
+!/Assets/Game/Resources/Art Passes/Master Bedroom/Nightstand.meta

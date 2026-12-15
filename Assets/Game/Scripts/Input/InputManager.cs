@@ -7,16 +7,24 @@ using static GameInputAction;
 public class InputManager : MonoBehaviour, IPlayerActions
 {
     public UnityEvent<Vector2> OnMoveInput;
-
-   public UnityEvent<bool> OnSprintInput;
-
+    public UnityEvent<bool> OnSprintInput;
+    public UnityEvent OnInteractInput;
     private GameInputAction _InputAction;
+    public UnityEvent OnFlashlightInput;
+
+    public void OnFlashlight(InputAction.CallbackContext context)
+{
+    if (context.performed)
+    {
+        OnFlashlightInput?.Invoke();
+    }
+}
 
     public void OnInteract(InputAction.CallbackContext context)
     {
         if (context.performed)
         {
-            Debug.Log("Interact");
+            OnInteractInput?.Invoke();
         }
     }
 
