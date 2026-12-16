@@ -24,6 +24,13 @@ public class PlayerCharacter : MonoBehaviour
     public InteractDetector InteractDetector => _interactDetector;
     public InputManager Input => _input;
     public Flashlight Flashlight => _flashlight;
+
+    public bool IsHiding { get; private set; }
+
+    public void SetHiding(bool isHiding)
+{
+    IsHiding = isHiding;
+}
     
     private void Awake()
     {
