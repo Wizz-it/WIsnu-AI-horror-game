@@ -16,14 +16,20 @@ public partial class SetLastSeenPositionAction : Action
     }
 
     protected override Status OnUpdate()
-    {   
-        if (AI.Value == null && AI.Value.SightPerception == null)
+    {
+        if (AI.Value == null || AI.Value.SightPerception == null)
+        {
+            return Status.Failure;
+        }
+
+        if (AI.Value.SightPerception.CanSeeTarget == false)
         {
             return Status.Failure;
         }
         LastSeenPosition.Value = AI.Value.SightPerception.LastSeenPosition;
+        
         return Status.Success;
-    }
+}
 
     protected override void OnEnd()
     {

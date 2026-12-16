@@ -10,7 +10,7 @@ public partial class SetCanSeeTargetAction : Action
 {
     [SerializeReference] public BlackboardVariable<bool> CanSeeTarget;
     [SerializeReference] public BlackboardVariable<GhostAIController> AI;
-        
+
     protected override Status OnStart()
     {
         return Status.Running;
@@ -18,7 +18,7 @@ public partial class SetCanSeeTargetAction : Action
 
     protected override Status OnUpdate()
     {
-        if (AI.Value == null && AI.Value.SightPerception == null)
+        if (AI.Value == null || AI.Value.SightPerception == null)
         {
             return Status.Failure;
         }

@@ -31,7 +31,7 @@ public class GhostSpawner : MonoBehaviour
 
         yield return new WaitForSeconds(spawnDelay);
 
-        if (_aiController.Target == null && _aiController.Target.IsHiding == true)
+        if (_aiController.Target == null || _aiController.Target.IsHiding == true)
         {
             RestartSpawn();
             yield break;
@@ -52,7 +52,7 @@ public class GhostSpawner : MonoBehaviour
 
         _aiController.gameObject.SetActive(true);
 
-        _aiController.BehaviorGraphAgent.SetVariableValue("LastSeenPosition", _aiController.Target.transform.position);
         _aiController.BehaviorGraphAgent.enabled = true;
+        _aiController.BehaviorGraphAgent.SetVariableValue("LastSeenPosition", _aiController.Target.transform.position);
     }
 }
