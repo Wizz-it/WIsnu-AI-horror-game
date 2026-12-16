@@ -10,7 +10,7 @@ public partial class SetCanSeeTargetAction : Action
 {
     [SerializeReference] public BlackboardVariable<bool> CanSeeTarget;
     [SerializeReference] public BlackboardVariable<GhostAIController> AI;
-    
+        
     protected override Status OnStart()
     {
         return Status.Running;

@@ -28,10 +28,15 @@ public class PlayerCharacter : MonoBehaviour
     public bool IsHiding { get; private set; }
 
     public void SetHiding(bool isHiding)
-{
-    IsHiding = isHiding;
-}
-    
+    {
+        IsHiding = isHiding;
+    }
+
+    public void Death()
+    {
+        Debug.Log("Lose!");
+    }
+
     private void Awake()
     {
         Cursor.visible = false;
