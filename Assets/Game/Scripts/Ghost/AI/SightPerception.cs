@@ -14,12 +14,12 @@ public class SightPerception : MonoBehaviour
     [SerializeField]
     private LayerMask _targetLayer;
 
-    public bool CanSeePlayer { get; private set; }
+    public bool CanSeeTarget { get; private set; }
     public Vector3 LastSeenPosition { get; private set; }
 
     private void Update()
     {
-        CanSeePlayer = CheckSight();
+        CanSeeTarget = CheckSight();
     }
 
     public bool CheckSight()
