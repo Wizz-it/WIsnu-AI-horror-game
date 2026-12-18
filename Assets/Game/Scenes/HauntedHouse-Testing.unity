@@ -389,7 +389,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 8.897, y: -49.889, z: -1.237}
+  m_LocalEulerAnglesHint: {x: 0, y: -14.942, z: 0}
 --- !u!1001 &125760934
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3211,7 +3211,7 @@ MonoBehaviour:
   m_OverrideVoxelSize: 0
   m_VoxelSize: 0.16666667
   m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: 69c2d3169bd8ced4583a539265cefb5d, type: 2}
+  m_NavMeshData: {fileID: 23800000, guid: 386bcf46eee9eee4dbad94ff35ca377a, type: 2}
   m_BuildHeightMesh: 0
 --- !u!4 &1955982031
 Transform:
