@@ -95,8 +95,8 @@ MonoBehaviour:
     y: 0
     width: 347
     height: 601
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 202, y: 226}
+  m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 19}
   m_Panes:
   - {fileID: 19}
@@ -270,8 +270,8 @@ MonoBehaviour:
     y: 0
     width: 449
     height: 981
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 15}
   m_Panes:
   - {fileID: 15}
@@ -296,8 +296,8 @@ MonoBehaviour:
     y: 0
     width: 1124
     height: 601
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 18}
   m_Panes:
   - {fileID: 18}
@@ -442,8 +442,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1471
-    y: 79
+    x: 1472
+    y: 24
     width: 448
     height: 955
   m_SerializedDataModeController:
@@ -491,8 +491,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 627
-    y: 680
+    x: 628
+    y: 24
     width: 842
     height: 354
   m_SerializedDataModeController:
@@ -536,7 +536,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 338}
     m_SelectedIDs: 98cf0000
     m_LastClickedID: 53144
-    m_ExpandedIDs: 000000001acb00001ccb00001ecb000020cb000022cb000024cb000026cb000028cb00002acb00002ccb00002ecb000030cb000032cb000034cb000036cb000038cb00003acb00003ccb00003ecb000040cb000042cb000080cf00009ccf000022d00000ecd2000000ca9a3b
+    m_ExpandedIDs: 0000000036d4000038d400003ad400003cd400003ed4000040d4000042d4000044d4000046d4000048d400004ad400004cd400004ed4000050d4000052d4000054d4000056d4000058d400005ad400005cd400005ed40000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -565,7 +565,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 000000001acb00001ccb00001ecb000020cb000022cb000024cb000026cb000028cb00002acb00002ccb00002ecb000030cb000032cb000034cb000036cb000038cb00003acb00003ccb00003ecb000040cb000042cb0000
+    m_ExpandedIDs: 0000000036d4000038d400003ad400003cd400003ed4000040d4000042d4000044d4000046d4000048d400004ad400004cd400004ed4000050d4000052d4000054d4000056d4000058d400005ad400005cd400005ed40000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -597,18 +597,18 @@ MonoBehaviour:
     m_ExpandedInstanceIDs: c623000000000000d8cb00008ecf0000b0ce000054d0000060d00000cecb0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: HUDManager
-      m_OriginalName: HUDManager
+      m_Name: 
+      m_OriginalName: 
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 0
         height: 0
-      m_UserData: 56760
+      m_UserData: 0
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 0
+      m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 2}
@@ -645,7 +645,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 680
+    y: 24
     width: 626
     height: 354
   m_SerializedDataModeController:
@@ -746,7 +746,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 79
+    y: 24
     width: 1123
     height: 575
   m_SerializedDataModeController:
@@ -1440,8 +1440,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Hierarchy\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1124
-    y: 79
+    x: 1125
+    y: 24
     width: 345
     height: 575
   m_SerializedDataModeController:
@@ -1458,8 +1458,8 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: acd90000
-      m_LastClickedID: 55724
+      m_SelectedIDs: 
+      m_LastClickedID: 0
       m_ExpandedIDs: f0ecfeff9816ffff5a1effff9231ffff9455ffffd860ffff0664fffffa64ffffd06cffff746dffff266effffc870ffffa87effff1084ffff0a8affff828bffff309bffff489cffff0ef7ffff16fbfffffccf00001cd400006cd40000f8d40000a2d500004cd700003ed80000
       m_RenameOverlay:
         m_UserAcceptedRename: 0

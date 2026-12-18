@@ -51,11 +51,13 @@ public class InteractDetector : MonoBehaviour
                 if (interactable != null)
                 {
                     _detectedInteractable = interactable;
+                    HUDManager.Instance.InteractionInfoUI.SetNameText(_detectedInteractable.Name);
+                    HUDManager.Instance.InteractionInfoUI.SetVisible(true);
                 }
-                else
-                {
-                    _detectedInteractable = null;
-                }
+            }
+            else
+            {
+                HUDManager.Instance.InteractionInfoUI.SetVisible(false);
             }
         }
         
@@ -68,6 +70,7 @@ public class InteractDetector : MonoBehaviour
             _detectedInteractable.Interact(_owner);
             _detectedInteractable = null;
             _isInteracting = true;
+            HUDManager.Instance.InteractionInfoUI.SetVisible(false);  
         }
     }
 
