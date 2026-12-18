@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class PlayerCharacterStamina : MonoBehaviour
@@ -12,11 +13,14 @@ public class PlayerCharacterStamina : MonoBehaviour
     private float _staminaRegenValue = 10;
 
     private float _currentStamina;
+    private Coroutine _stopRegenStaminaCoroutine;
+    private bool _isWaitingRegenStamina;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Awake()
     {
         _currentStamina = _maxStamina;
+        HUDManager.Instance.StaminaUI.SetStaminaFill(_currentStamina, _maxStamina);
     }
     
     private void Update()
@@ -27,6 +31,12 @@ public class PlayerCharacterStamina : MonoBehaviour
     {
         if (_characterMovement.IsSprint)
         {
+            if (_stopRegenStaminaCoroutine != null)
+            {
+                StopCoroutine(_stopRegenStaminaCoroutine);
+                _stopRegenStaminaCoroutine = null;
+            }
+            _isWaitingRegenStamina = false;
             //pengurangan stamina
             if (_currentStamina > 0)
             {
@@ -38,8 +48,24 @@ public class PlayerCharacterStamina : MonoBehaviour
         } else
         {
             //regen stamina
-            _currentStamina = _currentStamina + _staminaRegenValue * Time.deltaTime;
+            if (_currentStamina < _maxStamina)
+            {
+                _currentStamina = _currentStamina + _staminaRegenValue * Time.deltaTime;
+            } 
+            else if(!_isWaitingRegenStamina)
+            {
+                _stopRegenStaminaCoroutine = StartCoroutine(StopRegenStaminaWait());
+                _isWaitingRegenStamina = true;
+            }
+        
         }
         _currentStamina = Mathf.Clamp(_currentStamina, 0, _maxStamina); 
+        HUDManager.Instance.StaminaUI.SetStaminaFill(_currentStamina, _maxStamina);
     } 
+
+    private IEnumerator StopRegenStaminaWait()
+    {
+        yield return new WaitForSeconds(1f);
+        HUDManager.Instance.StaminaUI.SetVisible(false);
+    }
 }
