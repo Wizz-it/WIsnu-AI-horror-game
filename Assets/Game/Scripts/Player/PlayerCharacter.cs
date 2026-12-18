@@ -1,5 +1,6 @@
+using System.Security.AccessControl;
 using UnityEngine;
-
+using UnityEngine.Events;
 public class PlayerCharacter : MonoBehaviour
 {
     [SerializeField]
@@ -16,6 +17,8 @@ public class PlayerCharacter : MonoBehaviour
     private InputManager _input;
     [SerializeField]
     private Flashlight _flashlight;
+
+    public UnityEvent OnDeath;
 
     public PlayerCharacterMovement Movement => _movement;
     public PlayerCharacterStamina Stamina => _stamina;
@@ -34,7 +37,9 @@ public class PlayerCharacter : MonoBehaviour
 
     public void Death()
     {
-        Debug.Log("Lose!");
+        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
+        OnDeath?.Invoke();
     }
 
     private void Awake()

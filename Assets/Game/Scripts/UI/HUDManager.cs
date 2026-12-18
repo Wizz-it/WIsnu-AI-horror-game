@@ -8,6 +8,8 @@ public class HUDManager : MonoBehaviour
     private BatteryLevelUI _batteryLevelUI;
     [SerializeField]
     private InteractionInfoUI _interactionInfoUI;
+    [SerializeField]
+    private CrosshairUI _crosshairUI;
 
     private static HUDManager _instance;
 
@@ -15,6 +17,8 @@ public class HUDManager : MonoBehaviour
     public StaminaUI StaminaUI => _staminaUI;
     public BatteryLevelUI BatteryLevelUI => _batteryLevelUI;
     public InteractionInfoUI InteractionInfoUI => _interactionInfoUI;
+    public CrosshairUI CrosshairUI => _crosshairUI;
+
     private void Awake()
     {
         if (_instance != null)

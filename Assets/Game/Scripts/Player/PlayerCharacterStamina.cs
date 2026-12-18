@@ -16,13 +16,12 @@ public class PlayerCharacterStamina : MonoBehaviour
     private Coroutine _stopRegenStaminaCoroutine;
     private bool _isWaitingRegenStamina;
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    private void Awake()
+    // Start is called once before the first execution of Update after the MonoBehaviour is created   
+    private void Start()
     {
         _currentStamina = _maxStamina;
         HUDManager.Instance.StaminaUI.SetStaminaFill(_currentStamina, _maxStamina);
     }
-    
     private void Update()
     {
         CalculateStamina();
