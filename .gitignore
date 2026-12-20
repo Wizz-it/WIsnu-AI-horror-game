@@ -139,3 +139,7 @@ InitTestScene*.unity*
 !/Assets/Game/Resources/Art Passes/Master Bedroom/Wardrobe.meta
 !/Assets/Game/Resources/Art Passes/Master Bedroom/Nightstand/
 !/Assets/Game/Resources/Art Passes/Master Bedroom/Nightstand.meta
+
+# Environment blockout
+!/Assets/Game/Resources/Blockout/
+!/Assets/Game/Resources/Blockout/**
