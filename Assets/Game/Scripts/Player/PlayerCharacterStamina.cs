@@ -11,6 +11,8 @@ public class PlayerCharacterStamina : MonoBehaviour
     private float _sprintStaminaCost = 10;
     [SerializeField]
     private float _staminaRegenValue = 10;
+    [SerializeField]
+    private AudioSource _breathingAudio;
 
     private float _currentStamina;
     private Coroutine _stopRegenStaminaCoroutine;
@@ -58,6 +60,12 @@ public class PlayerCharacterStamina : MonoBehaviour
             }
         
         }
+        // Mengubah volume breathing audio berdasarkan stamina player
+        // Stamina harus di normalisasi agar nilainya dari  0 - 1
+        // jadi stamina harus dibagi dengan maksimum stamina
+        // Semakin besar stamina maka volume semakin kecil
+        // Semakin kecil stamina maka volume semakin besar
+        _breathingAudio.volume = 1 - (_currentStamina / _maxStamina);
         _currentStamina = Mathf.Clamp(_currentStamina, 0, _maxStamina); 
         HUDManager.Instance.StaminaUI.SetStaminaFill(_currentStamina, _maxStamina);
     } 

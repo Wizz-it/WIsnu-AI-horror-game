@@ -20,6 +20,7 @@ public class Door : MonoBehaviour, IInteractable
     protected Coroutine _animatingDoorCoroutine;
     public UnityEvent OnDoorOpen;
     public UnityEvent OnDoorClose;
+    public UnityEvent OnOpenLockedDoor;
 
     public string Name => _name;
     public bool IsAnimating => _isAnimating;
@@ -32,6 +33,7 @@ public class Door : MonoBehaviour, IInteractable
             bool hasKey = player.Inventory.CheckItem(_keyID);
             if (hasKey == false)
             {
+                OnOpenLockedDoor?.Invoke();
                 return;          // terkunci & tanpa kunci → berhenti di sini
             }
             _isLocked = false;   // punya kunci → buka gemboknya saja
