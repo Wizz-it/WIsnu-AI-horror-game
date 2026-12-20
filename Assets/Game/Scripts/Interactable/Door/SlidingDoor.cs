@@ -10,42 +10,58 @@ public class SlidingDoor : Door
 
     public override void Open()
     {
-        //do something before door open 
-        if (_animatingDoorCoroutine != null)
-        {
-            StopCoroutine(_animatingDoorCoroutine);
-        }
-        StartCoroutine(SlideDoor(_openPosition));
+        StopCurrentAnimation();
+        _animatingDoorCoroutine = StartCoroutine(SlideDoor(_openPosition));
         base.Open();
-        //do something after door open
     }
 
     public override void Close()
     {
-        //do something before door close 
+        StopCurrentAnimation();
+        _animatingDoorCoroutine = StartCoroutine(SlideDoor(_closedPosition));
+        base.Close();
+    }
+
+    private void StopCurrentAnimation()
+    {
         if (_animatingDoorCoroutine != null)
         {
             StopCoroutine(_animatingDoorCoroutine);
+            _animatingDoorCoroutine = null;
         }
-        StartCoroutine(SlideDoor(_closedPosition));
-        base.Close();
-        //do something after door close
+
+        _isAnimating = false;
     }
 
     private IEnumerator SlideDoor(Vector3 targetPosition)
     {
-       _isAnimating = true;
-       Vector3 startPosition = _doorTransform.localPosition;
-       float time = 0;
+        _isAnimating = true;
+        Vector3 startPosition = _doorTransform.localPosition;
+        float time = 0f;
 
-       while (time < _duration)
+        if (_duration <= 0f)
         {
-            time = time + Time.deltaTime;
-            Vector3 position = Vector3.Lerp(startPosition, targetPosition, time / _duration);
-            _doorTransform.localPosition = position;
-            yield return null; 
-        }   
+            _doorTransform.localPosition = targetPosition;
+            _isAnimating = false;
+            _animatingDoorCoroutine = null;
+            yield break;
+        }
+
+        while (time < _duration)
+        {
+            time += Time.deltaTime;
+            float progress = Mathf.Clamp01(time / _duration);
+            _doorTransform.localPosition = Vector3.Lerp(
+                startPosition,
+                targetPosition,
+                progress
+            );
+
+            yield return null;
+        }
+
         _doorTransform.localPosition = targetPosition;
         _isAnimating = false;
+        _animatingDoorCoroutine = null;
     }
 }
