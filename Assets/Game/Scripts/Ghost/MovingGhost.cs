@@ -31,7 +31,7 @@ public class MovingGhost : MonoBehaviour
         }
     }
 
-    private void MoveToNextDestination()
+    public void MoveToNextDestination()
     {
         if (_destinations.Count > _destinationIndex)
         {
