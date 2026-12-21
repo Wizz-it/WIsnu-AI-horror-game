@@ -8,18 +8,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Game/Scenes/MainMenu.unity
     guid: cad62e3176bb7494385ff3c1fb3bee0f
-  - enabled: 0
-    path: Assets/Game/Scenes/HauntedHouse-Testing.unity
-    guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Game/Scenes/WinScreen.unity
-    guid: 4521872693832fd49b27fc5d8048d497
+    path: Assets/Game/Scenes/TheCursedHouse.unity
+    guid: ad70f8082aec32441ac590e0ef373c27
   - enabled: 1
     path: Assets/Game/Scenes/LoseScreen.unity
     guid: df0eca417dc6fc84b910805a38199262
   - enabled: 1
-    path: Assets/Game/Scenes/TheCursedHouse.unity
-    guid: ad70f8082aec32441ac590e0ef373c27
+    path: Assets/Game/Scenes/WinScreen.unity
+    guid: 4521872693832fd49b27fc5d8048d497
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 99f9c9493070a9d4c979a8fec7c5a8d3, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
