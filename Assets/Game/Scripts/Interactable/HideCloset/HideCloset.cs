@@ -96,8 +96,8 @@ public class HideCloset : MonoBehaviour, IInteractable
             yield return null;
         }
 
-        _hidingPlayer.transform.position = _hidePosition.position;
-        _hidingPlayer.transform.rotation = _hidePosition.rotation;
+        _hidingPlayer.transform.position = _unhidePosition.position;
+        _hidingPlayer.transform.rotation = _unhidePosition.rotation;
 
         _door.Close();
 

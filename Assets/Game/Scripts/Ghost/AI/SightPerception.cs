@@ -6,6 +6,8 @@ public class SightPerception : MonoBehaviour
     private Transform _eyePosition;
     [SerializeField]
     private Transform _target;
+    [SerializeField] 
+    private float _memoryDuration = 2f;
 
     [SerializeField]
     private float _viewDistance = 10f;
@@ -13,6 +15,8 @@ public class SightPerception : MonoBehaviour
     private float _viewAngle = 70f;
     [SerializeField]
     private LayerMask _targetLayer;
+
+    private float _lastSeenTime = -999f;
 
     public bool CanSeeTarget { get; private set; }
     public Vector3 LastSeenPosition { get; private set; }
@@ -51,11 +55,12 @@ public class SightPerception : MonoBehaviour
             if (hit.transform == _target)
             {
                 LastSeenPosition = _target.position;
+                _lastSeenTime = Time.time;
                 return true;
             }
             
         }
-        return false;
+        return Time.time - _lastSeenTime < _memoryDuration;
     }
 
     private void OnDrawGizmos()
