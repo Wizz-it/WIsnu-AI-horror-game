@@ -186072,7 +186072,7 @@ Transform:
   m_GameObject: {fileID: 1053415731}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.9472103, z: 0, w: 0.32061294}
-  m_LocalPosition: {x: -3.36, y: 5.377, z: 2.585}
+  m_LocalPosition: {x: -3.117, y: 4.718, z: 3.397}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -244658,15 +244658,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3516594653289299714, guid: fe23bb231fbb9394ea8ebff7b111912a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.36
+      value: -3.117
       objectReference: {fileID: 0}
     - target: {fileID: 3516594653289299714, guid: fe23bb231fbb9394ea8ebff7b111912a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.777
+      value: 3.118
       objectReference: {fileID: 0}
     - target: {fileID: 3516594653289299714, guid: fe23bb231fbb9394ea8ebff7b111912a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.585
+      value: 3.397
       objectReference: {fileID: 0}
     - target: {fileID: 3516594653289299714, guid: fe23bb231fbb9394ea8ebff7b111912a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -283059,15 +283059,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4070529080487369097, guid: 91310f09a2fa89b4fbf306e81918eab0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.36
+      value: -3.117
       objectReference: {fileID: 0}
     - target: {fileID: 4070529080487369097, guid: 91310f09a2fa89b4fbf306e81918eab0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.377
+      value: 4.718
       objectReference: {fileID: 0}
     - target: {fileID: 4070529080487369097, guid: 91310f09a2fa89b4fbf306e81918eab0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.585
+      value: 3.397
       objectReference: {fileID: 0}
     - target: {fileID: 4070529080487369097, guid: 91310f09a2fa89b4fbf306e81918eab0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -371183,8 +371183,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 80892785792955650, guid: b058aaf2cf0a9aa4fa544129e3bb0cdd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 80892785792955650, guid: b058aaf2cf0a9aa4fa544129e3bb0cdd, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.711
+      value: 0.3181
       objectReference: {fileID: 0}
     - target: {fileID: 2609508446733463493, guid: b058aaf2cf0a9aa4fa544129e3bb0cdd, type: 3}
       propertyPath: m_LocalPosition.x
