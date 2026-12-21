@@ -104,42 +104,549 @@ InitTestScene*.unity*
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
 
 # ── Aset 3D: hanya yang dipakai scene yang ikut ──
-/Assets/Game/Resources/Art Passes/*
+/Assets/Game/Art/Resources/Art Passes/*
 
 # Door
-!/Assets/Game/Resources/Art Passes/Door.meta
-!/Assets/Game/Resources/Art Passes/Door/
-/Assets/Game/Resources/Art Passes/Door/Texture/*
-!/Assets/Game/Resources/Art Passes/Door/Texture/Door_7/
-!/Assets/Game/Resources/Art Passes/Door/Texture/Door_7.meta
-!/Assets/Game/Resources/Art Passes/Door/Texture/Door_Knob/
-!/Assets/Game/Resources/Art Passes/Door/Texture/Door_Knob.meta
+!/Assets/Game/Art/Resources/Art Passes/Door.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/
+/Assets/Game/Art/Resources/Art Passes/Door/Texture/*
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob/
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob.meta
 
 # Keys
-!/Assets/Game/Resources/Art Passes/Keys.meta
-!/Assets/Game/Resources/Art Passes/Keys/
-/Assets/Game/Resources/Art Passes/Keys/*
-!/Assets/Game/Resources/Art Passes/Keys/Key With Tag/
-!/Assets/Game/Resources/Art Passes/Keys/Key With Tag.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/
+/Assets/Game/Art/Resources/Art Passes/Keys/*
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag.meta
 
 # Props
-!/Assets/Game/Resources/Art Passes/Props.meta
-!/Assets/Game/Resources/Art Passes/Props/
-/Assets/Game/Resources/Art Passes/Props/*
-!/Assets/Game/Resources/Art Passes/Props/Flash Light/
-!/Assets/Game/Resources/Art Passes/Props/Flash Light.meta
-!/Assets/Game/Resources/Art Passes/Props/Battery/
-!/Assets/Game/Resources/Art Passes/Props/Battery.meta
+!/Assets/Game/Art/Resources/Art Passes/Props.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/
+/Assets/Game/Art/Resources/Art Passes/Props/*
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery.meta
 
 # Master Bedroom
-!/Assets/Game/Resources/Art Passes/Master Bedroom.meta
-!/Assets/Game/Resources/Art Passes/Master Bedroom/
-/Assets/Game/Resources/Art Passes/Master Bedroom/*
-!/Assets/Game/Resources/Art Passes/Master Bedroom/Wardrobe/
-!/Assets/Game/Resources/Art Passes/Master Bedroom/Wardrobe.meta
-!/Assets/Game/Resources/Art Passes/Master Bedroom/Nightstand/
-!/Assets/Game/Resources/Art Passes/Master Bedroom/Nightstand.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/
+/Assets/Game/Art/Resources/Art Passes/Master Bedroom/*
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe/
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand/
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand.meta
 
 # Environment blockout
-!/Assets/Game/Resources/Blockout/
-!/Assets/Game/Resources/Blockout/**
+!/Assets/Game/Art/Resources/Blockout/
+!/Assets/Game/Art/Resources/Blockout/**
+
+# Exact allowlist for assets referenced by build scenes and the current Blockout scene
+/Assets/Game/Art/Resources/**
+!/Assets/Game/Art/Resources/**/
+!/Assets/Game/Art/Resources.meta
+!/Assets/Game/Art/Resources/Art Passes.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Materials/prison door.mat
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Materials/prison door.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Models/prison door.fbx
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Models/prison door.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Prefabs/PrisonDoor.prefab
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Prefabs/PrisonDoor.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures/prison_door_BaseColor.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures/prison_door_BaseColor.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures/prison_door_Metallic.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures/prison_door_Metallic.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures/prison_door_Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures/prison_door_Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures/prison_door_Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Prison/Prison Door/Textures/prison_door_Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Materials/01.mat
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Materials/01.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Materials/02.mat
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Materials/02.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Models/Door_Metal_Old.fbx
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Models/Door_Metal_Old.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Prefabs/MetalDoor.prefab
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Prefabs/MetalDoor.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/01_BaseColor.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/01_BaseColor.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/01_Metallic.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/01_Metallic.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/01_Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/01_Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/01_Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/01_Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/02_Alpha_BaseColor.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/02_Alpha_BaseColor.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/02_Metallic.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/02_Metallic.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/02_Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/02_Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/02_Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Basement/Storage/Metal Door/Textures/02_Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/1.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/1/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/1/Models/Curtain.fbx
+!/Assets/Game/Art/Resources/Art Passes/Curtain/1/Models/Curtain.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/1/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/1/Prefabs/Curtain.prefab
+!/Assets/Game/Art/Resources/Art Passes/Curtain/1/Prefabs/Curtain.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/2.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/2/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/2/Models/Curtain_low.fbx
+!/Assets/Game/Art/Resources/Art Passes/Curtain/2/Models/Curtain_low.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/2/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Curtain/2/Prefabs/Curtain Red.prefab
+!/Assets/Game/Art/Resources/Art Passes/Curtain/2/Prefabs/Curtain Red.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Door.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Audio.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Audio/Door_Close.wav
+!/Assets/Game/Art/Resources/Art Passes/Door/Audio/Door_Close.wav.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Audio/Door_Open.wav
+!/Assets/Game/Art/Resources/Art Passes/Door/Audio/Door_Open.wav.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_15_Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_15_Materials/Door_15_White.mat
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_15_Materials/Door_15_White.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_6_Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_6_Materials/Door_6_Brown.mat
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_6_Materials/Door_6_Brown.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_7_Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_7_Materials/Door_7_White.mat
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_7_Materials/Door_7_White.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_Knob_Material.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_Knob_Material/Bronze.mat
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_Knob_Material/Bronze.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_Knob_Material/Silver.mat
+!/Assets/Game/Art/Resources/Art Passes/Door/Materials/Door_Knob_Material/Silver.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Mesh.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Mesh/Knob_1.FBX
+!/Assets/Game/Art/Resources/Art Passes/Door/Mesh/Knob_1.FBX.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Mesh/Wood_Door.FBX
+!/Assets/Game/Art/Resources/Art Passes/Door/Mesh/Wood_Door.FBX.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_15.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_15/Door_15_White.prefab
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_15/Door_15_White.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_6.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_6/Door_6_Brown.prefab
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_6/Door_6_Brown.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_7.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_7/Door_7_White.prefab
+!/Assets/Game/Art/Resources/Art Passes/Door/Prefab/Wood/Door_7/Door_7_White.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15/Door_15_Albedo.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15/Door_15_Albedo.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15/Door_15_AO.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15/Door_15_AO.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15/Door_15_Normal.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15/Door_15_Normal.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15/Door_15_Spec.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_15/Door_15_Spec.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_6.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_6/Door_6_Albedo.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_6/Door_6_Albedo.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_6/Door_6_Normal.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_6/Door_6_Normal.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_6/Door_6_Spec.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_6/Door_6_Spec.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/Door_7_Albedo.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/Door_7_Albedo.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/Door_7_AO.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/Door_7_AO.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/Door_7_Normal.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/Door_7_Normal.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/Door_7_Spec.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_7/Door_7_Spec.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob/Knob_Albedo.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob/Knob_Albedo.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob/Knob_Normal.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob/Knob_Normal.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob/Knob_Spec.tga
+!/Assets/Game/Art/Resources/Art Passes/Door/Texture/Door_Knob/Knob_Spec.tga.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Materials/Key.mat
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Materials/Key.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Materials/KeyTag.mat
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Materials/KeyTag.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Materials/Ring.mat
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Materials/Ring.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Models/Key.fbx
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Models/Key.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Prefabs/Key.prefab
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Prefabs/Key.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_Albedo.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_Albedo.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_AO.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_AO.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_Metalness.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_Metalness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Key_Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_Albedo.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_Albedo.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_AO.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_AO.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_Metalness.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_Metalness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_KeyTag_Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_Albedo.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_Albedo.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_AO.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_AO.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_Metalness.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_Metalness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Keys/Key With Tag/Textures/T_Ring_Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Desk.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Desk/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Desk/Models/Desk.fbx
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Desk/Models/Desk.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Desk/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Desk/Prefabs/Desk.prefab
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Desk/Prefabs/Desk.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand/Models/Nightstand_SF.fbx
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand/Models/Nightstand_SF.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand/Prefabs/Nightstand_SF.prefab
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Nightstand/Prefabs/Nightstand_SF.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe/Alt.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe/Alt/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe/Alt/Models/Master_Wardrobe.fbx
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe/Alt/Models/Master_Wardrobe.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe/Alt/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe/Alt/Prefabs/Master Wardrobe.prefab
+!/Assets/Game/Art/Resources/Art Passes/Master Bedroom/Wardrobe/Alt/Prefabs/Master Wardrobe.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Props.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Materials/battery.mat
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Materials/battery.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Models/battery.fbx
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Models/battery.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Prefabs/Battery.prefab
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Prefabs/Battery.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Textures.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Textures/lowBatery_bateria.001_BaseColor.png
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Textures/lowBatery_bateria.001_BaseColor.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Textures/lowBatery_bateria.001_Metallic.png
+!/Assets/Game/Art/Resources/Art Passes/Props/Battery/Textures/lowBatery_bateria.001_Metallic.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Materials/FlashLight.mat
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Materials/FlashLight.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Models/FlashLight.fbx
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Models/FlashLight.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Prefabs/Flash Light.prefab
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Prefabs/Flash Light.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/BaseColor.png
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/BaseColor.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/Emissive.png
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/Emissive.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/Metallic.png
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/Metallic.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Props/Flash Light/Textures/Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flashlight-alt.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flashlight-alt/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flashlight-alt/Models/flashlight0417.fbx
+!/Assets/Game/Art/Resources/Art Passes/Props/Flashlight-alt/Models/flashlight0417.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flashlight-alt/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Props/Flashlight-alt/Prefabs/Flashlight.prefab
+!/Assets/Game/Art/Resources/Art Passes/Props/Flashlight-alt/Prefabs/Flashlight.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Materials.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Materials/Mat_Furnitures_2.mat
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Materials/Mat_Furnitures_2.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Materials/Mat_Gramophone.mat
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Materials/Mat_Gramophone.mat.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Meshes.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Meshes/sofa_big.fbx
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Meshes/sofa_big.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Meshes/sofa_small.fbx
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Meshes/sofa_small.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Meshes/tea_table.fbx
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Meshes/tea_table.fbx.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Prefabs/sofa_big.prefab
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Prefabs/sofa_big.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Prefabs/sofa_small.prefab
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Prefabs/sofa_small.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Prefabs/tea_table 1.prefab
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Prefabs/tea_table 1.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_BaseColor.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_BaseColor.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_Height.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_Height.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_Metallic.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_Metallic.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Furnitures_2/furnitures_2_Mat_Furnitures_2_Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone/gramafon_Mat_Gramafon_BaseColor.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone/gramafon_Mat_Gramafon_BaseColor.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone/gramafon_Mat_Gramafon_Metallic.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone/gramafon_Mat_Gramafon_Metallic.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone/gramafon_Mat_Gramafon_Normal.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone/gramafon_Mat_Gramafon_Normal.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone/gramafon_Mat_Gramafon_Roughness.png
+!/Assets/Game/Art/Resources/Art Passes/Vintage Living Room Props/Textures/Gramophone/gramafon_Mat_Gramafon_Roughness.png.meta
+!/Assets/Game/Art/Resources/Art Passes/Window.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/1.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/1/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/1/Models/Standard Window.dae
+!/Assets/Game/Art/Resources/Art Passes/Window/1/Models/Standard Window.dae.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/1/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/1/Prefabs/Standard Window.prefab
+!/Assets/Game/Art/Resources/Art Passes/Window/1/Prefabs/Standard Window.prefab.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/2.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/2/Models.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/2/Models/Window.dae
+!/Assets/Game/Art/Resources/Art Passes/Window/2/Models/Window.dae.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/2/Prefabs.meta
+!/Assets/Game/Art/Resources/Art Passes/Window/2/Prefabs/Window.prefab
+!/Assets/Game/Art/Resources/Art Passes/Window/2/Prefabs/Window.prefab.meta
+!/Assets/Game/Art/Resources/Audio.meta
+!/Assets/Game/Art/Resources/Audio/Ambience.meta
+!/Assets/Game/Art/Resources/Audio/Ambience/ambience_horror.mp3
+!/Assets/Game/Art/Resources/Audio/Ambience/ambience_horror.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Ambience/gameover.mp3
+!/Assets/Game/Art/Resources/Audio/Ambience/gameover.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Ambience/mainmenu.mp3
+!/Assets/Game/Art/Resources/Audio/Ambience/mainmenu.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Ambience/tense_loop.mp3
+!/Assets/Game/Art/Resources/Audio/Ambience/tense_loop.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Door.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Door/sfx_door_closed.mp3
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Door/sfx_door_closed.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Door/sfx_door_locked.mp3
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Door/sfx_door_locked.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Door/sfx_door_open.mp3
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Door/sfx_door_open.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Ghost.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Ghost/sfx_big_ghost_laugh.mp3
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Ghost/sfx_big_ghost_laugh.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Ghost/sfx_child_laugh.mp3
+!/Assets/Game/Art/Resources/Audio/Sound Effects/Ghost/sfx_child_laugh.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/sfx_breathing.mp3
+!/Assets/Game/Art/Resources/Audio/Sound Effects/sfx_breathing.mp3.meta
+!/Assets/Game/Art/Resources/Audio/Sound Effects/sfx_tense_ambience.mp3
+!/Assets/Game/Art/Resources/Audio/Sound Effects/sfx_tense_ambience.mp3.meta
+!/Assets/Game/Art/Resources/Blockout.meta
+!/Assets/Game/Art/Resources/Blockout/Ceiling 0.25x1.prefab
+!/Assets/Game/Art/Resources/Blockout/Ceiling 0.25x1.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Ceiling 0.5x0.5.prefab
+!/Assets/Game/Art/Resources/Blockout/Ceiling 0.5x0.5.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Ceiling 1x0.5.prefab
+!/Assets/Game/Art/Resources/Blockout/Ceiling 1x0.5.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Ceiling 1x1.prefab
+!/Assets/Game/Art/Resources/Blockout/Ceiling 1x1.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/CornerPillar.prefab
+!/Assets/Game/Art/Resources/Blockout/CornerPillar.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Door 2x3.prefab
+!/Assets/Game/Art/Resources/Blockout/Door 2x3.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Door 3x3.prefab
+!/Assets/Game/Art/Resources/Blockout/Door 3x3.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/DoorFloor.prefab
+!/Assets/Game/Art/Resources/Blockout/DoorFloor.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Floor 0.25x1.prefab
+!/Assets/Game/Art/Resources/Blockout/Floor 0.25x1.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Floor 0.5x0.25.prefab
+!/Assets/Game/Art/Resources/Blockout/Floor 0.5x0.25.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Floor 0.5x1.prefab
+!/Assets/Game/Art/Resources/Blockout/Floor 0.5x1.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Floor 1x0.75.prefab
+!/Assets/Game/Art/Resources/Blockout/Floor 1x0.75.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Floor 1x1.prefab
+!/Assets/Game/Art/Resources/Blockout/Floor 1x1.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Stairs 1.5x2.prefab
+!/Assets/Game/Art/Resources/Blockout/Stairs 1.5x2.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Stairs 3x4.prefab
+!/Assets/Game/Art/Resources/Blockout/Stairs 3x4.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Wall 0.5x3.prefab
+!/Assets/Game/Art/Resources/Blockout/Wall 0.5x3.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Wall 0.75x3.prefab
+!/Assets/Game/Art/Resources/Blockout/Wall 0.75x3.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Wall 1x3.prefab
+!/Assets/Game/Art/Resources/Blockout/Wall 1x3.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Wall 2x3.prefab
+!/Assets/Game/Art/Resources/Blockout/Wall 2x3.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Window Wall 1.2x0.96.prefab
+!/Assets/Game/Art/Resources/Blockout/Window Wall 1.2x0.96.prefab.meta
+!/Assets/Game/Art/Resources/Blockout/Window Wall 1.63x1.76.prefab
+!/Assets/Game/Art/Resources/Blockout/Window Wall 1.63x1.76.prefab.meta
+!/Assets/Game/Art/Resources/Characters.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations/Child Crying.fbx
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations/Child Crying.fbx.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations/Child Ghost.controller
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations/Child Ghost.controller.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations/Child Idle.fbx
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations/Child Idle.fbx.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations/Child Running.fbx
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Animations/Child Running.fbx.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/Body.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/Body/M_Body_Skin2.mat
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/Body/M_Body_Skin2.mat.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/Body/M_Face_Skin4_Var2.mat
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/Body/M_Face_Skin4_Var2.mat.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Dress_Skin2.mat
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Dress_Skin2.mat.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Eyes_Skin1.mat
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Eyes_Skin1.mat.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Hair.mat
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Hair.mat.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Lashes.mat
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Lashes.mat.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Shoes_Skin2.mat
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Materials/M_Shoes_Skin2.mat.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Mesh.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Mesh/SKM_DemonDoll_Rigged.fbx
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Mesh/SKM_DemonDoll_Rigged.fbx.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Prefab.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Prefab/Child Ghost.prefab
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Prefab/Child Ghost.prefab.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/SK_Hair_hair3_BaseMap.1001.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/SK_Hair_hair3_BaseMap.1001.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin1.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin1/T_Shoes_Skin1_AO_M_G.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin1/T_Shoes_Skin1_AO_M_G.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin1/T_Shoes_Skin1_BC.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin1/T_Shoes_Skin1_BC.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin1/T_Shoes_Skin1_N.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin1/T_Shoes_Skin1_N.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Body_Skin2_AO_M_G.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Body_Skin2_AO_M_G.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Body_Skin2_BC.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Body_Skin2_BC.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Body_Skin2_N.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Body_Skin2_N.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Dress_Skin2_AO_M_G.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Dress_Skin2_AO_M_G.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Dress_Skin2_BC_OP.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Dress_Skin2_BC_OP.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Dress_Skin2_N.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Dress_Skin2_N.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Shoes_Skin2_BC.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin2/T_Shoes_Skin2_BC.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin4.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin4/T_Face_Skin4_AO_M_G.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin4/T_Face_Skin4_AO_M_G.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin4/T_Face_Skin4_ColorVar.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin4/T_Face_Skin4_ColorVar.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin4/T_Face_Skin4_N.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/Skin4/T_Face_Skin4_N.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/T_Eyes_BC.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/T_Eyes_BC.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/T_Eyes_EMISS.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/T_Eyes_EMISS.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/T_Eyes_M_G.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/T_Eyes_M_G.png.meta
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/T_Lashes_OP.png
+!/Assets/Game/Art/Resources/Characters/DemonDoll/Textures/T_Lashes_OP.png.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations/CursedPriestAnimation.controller
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations/CursedPriestAnimation.controller.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations/Idle.fbx
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations/Idle.fbx.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations/Running.fbx
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations/Running.fbx.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations/Walking.fbx
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Animations/Walking.fbx.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Mesh.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Mesh/Priest-rigged.fbx
+!/Assets/Game/Art/Resources/Characters/Ghosts/Cursed Priest/Mesh/Priest-rigged.fbx.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Audio.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Audio/sfx_ghost_crying.mp3
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Audio/sfx_ghost_crying.mp3.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Models.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Models/Kunti.fbx
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Models/Kunti.fbx.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Prefabs.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Prefabs/Kunti.prefab
+!/Assets/Game/Art/Resources/Characters/Ghosts/Kunti/Prefabs/Kunti.prefab.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Pocong.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Pocong/Models.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Pocong/Models/pocong.fbx
+!/Assets/Game/Art/Resources/Characters/Ghosts/Pocong/Models/pocong.fbx.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Pocong/Prefabs.meta
+!/Assets/Game/Art/Resources/Characters/Ghosts/Pocong/Prefabs/pocong.prefab
+!/Assets/Game/Art/Resources/Characters/Ghosts/Pocong/Prefabs/pocong.prefab.meta
+!/Assets/Game/Art/Resources/Fonts.meta
+!/Assets/Game/Art/Resources/Fonts/Cinzel-Bold SDF.asset
+!/Assets/Game/Art/Resources/Fonts/Cinzel-Bold SDF.asset.meta
+!/Assets/Game/Art/Resources/Light Cookies.meta
+!/Assets/Game/Art/Resources/Light Cookies/Flashlight.meta
+!/Assets/Game/Art/Resources/Light Cookies/Flashlight/cookie_4.jpg
+!/Assets/Game/Art/Resources/Light Cookies/Flashlight/cookie_4.jpg.meta
+!/Assets/Game/Art/Resources/Logo.meta
+!/Assets/Game/Art/Resources/Logo/title.png
+!/Assets/Game/Art/Resources/Logo/title.png.meta
+!/Assets/Game/Art/Resources/UI.meta
+!/Assets/Game/Art/Resources/UI/Sprites.meta
+!/Assets/Game/Art/Resources/UI/Sprites/battery-fill.png
+!/Assets/Game/Art/Resources/UI/Sprites/battery-fill.png.meta
+!/Assets/Game/Art/Resources/UI/Sprites/battery-level.png
+!/Assets/Game/Art/Resources/UI/Sprites/battery-level.png.meta
+!/Assets/Game/Art/Resources/UI/Sprites/circle.png
+!/Assets/Game/Art/Resources/UI/Sprites/circle.png.meta
+!/Assets/Game/Art/Resources/UI/Sprites/Square.png
+!/Assets/Game/Art/Resources/UI/Sprites/Square.png.meta
+!/Assets/Game/Art/Resources/UI/Sprites/T_E_Key_White.png
+!/Assets/Game/Art/Resources/UI/Sprites/T_E_Key_White.png.meta
